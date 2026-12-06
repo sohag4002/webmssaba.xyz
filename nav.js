@@ -61,7 +61,7 @@
       const formData = new FormData(contactForm);
       const name = String(formData.get("name") || "").trim();
       formStatus.hidden = false;
-      formStatus.textContent = `Thank you${name ? `, ${name}` : ""}. Your inquiry has been recorded for the Sohag Online / WebMS Saba team. For urgent API or account requests, email support@webmssaba.xyz.`;
+      formStatus.textContent = `Thank you${name ? `, ${name}` : ""}. Your inquiry has been recorded for the WebMS Saba team. For urgent API or account requests, email support@webmssaba.xyz.`;
       contactForm.reset();
     });
   }
